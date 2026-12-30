@@ -6,6 +6,7 @@ module.exports = withModuleFederationPlugin({
 
   exposes: {
     './Component': './src/app/app.ts',
+    './Carrinho': './src/app/components/carrinho/carrinho.ts',
   },
 
   shared: {
